@@ -1,1 +1,2 @@
 code for main page 
+code for the conflict page
