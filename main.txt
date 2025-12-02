@@ -1,3 +1,8 @@
+
 code for main page
 code for the master second commit
  
+
+code for main page 
+code for the conflict page
+
