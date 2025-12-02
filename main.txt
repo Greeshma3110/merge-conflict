@@ -1,1 +1,3 @@
-code for main page 
+code for main page
+code for the master second commit
+ 
